@@ -1,0 +1,32 @@
+{
+    "Старе фото": [
+        "grayscale",
+        "contrast_down",
+        "brightness_up"
+    ],
+    "Драматичний": [
+        "contrast_up",
+        "sharpen"
+    ],
+    "М'яке розмиття": [
+        "blur",
+        "brightness_up"
+    ],
+    "Комікс": [
+        "contour",
+        "contrast_up"
+    ],
+    "Чорно-білий контраст": [
+        "grayscale",
+        "contrast_up"
+    ],
+    "Рельєфний контур": [
+        "emboss",
+        "contrast_up"
+    ],
+    "test preset": [
+        "blur",
+        "brightness_up",
+        "contrast_up"
+    ]
+}
